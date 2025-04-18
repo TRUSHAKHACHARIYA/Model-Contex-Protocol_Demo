@@ -1,3 +1,4 @@
+import utils.session
 from flask import Flask, session, request, render_template
 from datetime import timedelta
 
